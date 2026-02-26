@@ -1,0 +1,48 @@
+{
+  "name": "whatsapp-desktop",
+  "version": "1.0.0",
+  "description": "WhatsApp Web için bir masaüstü uygulaması",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "electron",
+    "desktop",
+    "messaging"
+  ],
+  "author": "İsmet Kabatepe",
+  "license": "MIT",
+  "homepage": "https://github.com/ismetkabatepe/whatsapp-desktop",
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.ismetkabatepe.whatsappdesktop",
+    "productName": "WhatsApp Desktop",
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "icon.png",
+      "category": "Network",
+      "description": "WhatsApp Web için masaüstü uygulaması",
+      "maintainer": "İsmet Kabatepe <ismet@example.com>",
+      "vendor": "İsmet Kabatepe"
+    }
+  }
+}
